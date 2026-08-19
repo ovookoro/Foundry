@@ -1,85 +1,58 @@
-# Foundry
+# Foundry — v2
 
-> A sample project scaffold — this README is placeholder content to get the repo started.
+> Version 2 of the sample README. Leaner, sharper, and reorganized around what matters: getting things built.
 
-![status](https://img.shields.io/badge/status-in%20development-orange)
+![version](https://img.shields.io/badge/version-2.0.0-brightgreen)
+![status](https://img.shields.io/badge/status-active-success)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
-## Overview
+## What's New in v2
 
-Foundry is a workspace for shaping ideas into working software. This README contains sample text you can replace as the project takes shape — use it as a template for structure and tone.
+- Restructured README with a quickstart-first layout
+- Added a demo page: [hello.html](hello.html)
+- Simplified the roadmap and trimmed placeholder filler
+- Clearer contribution guidelines
 
-## Features
-
-- **Fast setup** — clone the repo and get running in under a minute
-- **Modular design** — pick only the pieces you need
-- **Sensible defaults** — works out of the box, configurable when you need it
-- **Well documented** — every module ships with examples
-
-## Getting Started
-
-### Prerequisites
-
-- Git
-- Your runtime of choice (Node.js, Python, etc.)
-
-### Installation
+## Quickstart
 
 ```bash
 git clone https://github.com/your-username/foundry.git
 cd foundry
-# install dependencies, e.g.:
-# npm install
+open hello.html   # view the demo page
 ```
 
-### Usage
+## About
 
-```bash
-# run the project, e.g.:
-# npm start
-```
+Foundry is a workspace for shaping ideas into working software. Where v1 sketched the outline, v2 focuses on the essentials: a fast path from clone to running code.
 
-Example:
+## Demo
 
-```js
-import { forge } from "foundry";
-
-const result = forge("idea");
-console.log(result); // → "working software"
-```
+Open [hello.html](hello.html) in your browser for a minimal working example — a single self-contained page with no dependencies.
 
 ## Project Structure
 
 ```
 foundry/
-├── src/        # source code
-├── tests/      # test suites
-├── docs/       # documentation
-└── Readme.md   # you are here
+├── Readme.md       # original v1 README
+├── Readme-v2.md    # you are here
+└── hello.html      # demo page
 ```
 
 ## Roadmap
 
-- [x] Initialize repository
-- [x] Write the README
-- [ ] Add source scaffolding
-- [ ] Set up CI
-- [ ] First release
+- [x] v1 — repository initialized, README written
+- [x] v2 — README revised, demo page added
+- [ ] v3 — source scaffolding and tests
+- [ ] v4 — CI pipeline and first release
 
 ## Contributing
 
-Contributions are welcome! Fork the repo, create a feature branch, and open a pull request:
-
-```bash
-git checkout -b feature/my-improvement
-git commit -m "Add my improvement"
-git push origin feature/my-improvement
-```
+Fork, branch, commit, and open a pull request. Keep changes small and focused — one idea per PR.
 
 ## License
 
-This project is licensed under the MIT License — see the `LICENSE` file for details.
+MIT — see the `LICENSE` file for details.
 
 ---
 
-*Built with ☕ and curiosity.*
+*v2: less scaffolding, more substance.*
